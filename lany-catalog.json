@@ -1,0 +1,7 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LanyXiaosheng/lany-multi-agent-desktop/main/docs/schemas/plugins/lany-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "Lany Community Plugins",
+  "owner": "lanyxiaosheng",
+  "plugins": []
+}
